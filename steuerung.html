@@ -59,8 +59,11 @@
   .srow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0}
   .srow + .srow{border-top:1px solid var(--line)}
   .sbtns{display:flex;gap:8px;flex:none}
-  .cblk .srow{flex-wrap:wrap}
-  .cblk .sbtns .pill.sym{width:48px;padding:8px 0;font-size:16px;text-align:center}
+  .cblk .srow{flex-wrap:nowrap;align-items:flex-start}
+  .cblk .srow>div:first-child{flex:1;min-width:0}
+  .cblk .srow .small{white-space:normal;line-height:1.3}
+  .cblk .sbtns{margin-top:2px}
+  .cblk .sbtns .pill.sym{width:44px;padding:8px 0;font-size:16px;text-align:center}
   .cblk .sbtns{gap:6px;flex:0 1 auto;margin-left:auto;max-width:100%} .cblk .sbtns .pill{padding:8px 10px;font-size:13px;white-space:nowrap}
   #covRows .cblk{border-top:1px solid var(--line);padding-bottom:6px}
   .lblk{padding-bottom:6px}
@@ -337,7 +340,7 @@ const AREA_GRUPPE = { 'Terrasse': 'Terrasse' };
 const GRUPPEN_REIHENFOLGE = ['Obergeschoss', 'Untergeschoss'];
 /* ===================================================================== */
 
-const VERSION = 'v4.50 · 28.11. 14:25';
+const VERSION = 'v4.51 · 29.11. 09:20';
 const KEY = 'steuerung_tokens_v1';
 const TABKEY = 'steuerung_tab_v1';
 const ORIGIN = location.origin;
