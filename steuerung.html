@@ -322,7 +322,8 @@ const VERSTECKEN = [
 const AUSSCHLUSS = [
   /^switch\.(szenenschalter|schalter)_/,
   /permit_join|bridge/i,
-  /backlight|vibration|momentary|countdown|indicator|induction|power_on|child_lock|led_|relay_status/i,
+  /backlight|vibration|momentary|countdown|indicator|induction|power_on|child_lock|relay_status/i,
+  /^(?!light\.).*led_/i, // LED-Einstellungen von Schaltern weg, echte LED-Lichter (light.led_…) bleiben
 ];
 // Alles, was in Home Assistant im Bereich oder auf der Etage "Schalter" liegt, wird nie gezeigt
 const SCHALTER_BEREICH = /^schalter$/i;
@@ -340,7 +341,7 @@ const AREA_GRUPPE = { 'Terrasse': 'Terrasse' };
 const GRUPPEN_REIHENFOLGE = ['Obergeschoss', 'Untergeschoss'];
 /* ===================================================================== */
 
-const VERSION = 'v4.51 · 29.11. 09:20';
+const VERSION = 'v4.52 · 08.12. 12:27';
 const KEY = 'steuerung_tokens_v1';
 const TABKEY = 'steuerung_tab_v1';
 const ORIGIN = location.origin;
